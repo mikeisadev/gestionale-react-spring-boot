@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+html, body, #root {
+    height: 100%;
+}
+
+/* Stile per form e input */
+.input-style {
+    @apply p-2 border w-full rounded-md;
+}
+
+.button-primary {
+    @apply bg-blue-600 p-2 rounded-md text-white w-full;
+}
